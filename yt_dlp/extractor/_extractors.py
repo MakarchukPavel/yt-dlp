@@ -564,6 +564,7 @@ from .fancode import (
     FancodeLiveIE,
     FancodeVodIE,
 )
+from .faphouse import FaphouseIE
 from .fathom import FathomIE
 from .faulio import (
     FaulioIE,
